@@ -38,11 +38,12 @@ I built **[Harmonica](https://github.com/garvit-0ps/Harmonica)** because I wante
 
 ### ✨ About Me
 
-- 🐱🐶 Big animal person — cats and dogs always make my day better.
-- ✏️ I like drawing and sketching in my free time.
-- 🌿 Love being around nature, plants, and quiet places.
-- 🧪 Always down to try new tools, hobbies, or random project ideas just to see how they turn out.
-- 💻 Currently focused on improving **Harmonica** and experimenting with AI agents.
+- 🐱 Cats always make my day better
+- ✏️ I like drawing and sketching in my free time
+- 🌿 Love being around nature and quiet places
+- 🧠 Currently studying Psychology right now
+- 🧪 Always down to try new tools, hobbies, or random project ideas just to see how they turn out
+- 💻 Currently focused on improving **Harmonica** 
 
 ---
 
