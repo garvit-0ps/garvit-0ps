@@ -7,12 +7,12 @@
 > I build apps for fun, draw when I feel like it, and love trying new things, huge fan of cats and good music
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D2FF&secondaryColor=FF5B99&center=true&vCenter=true&width=620&height=46&lines=Flutter+Dev+%26+Hobby+Builder;Creator+of+Harmonica;Cats+%26+Dogs+Lover;Drawing+%26+Trying+New+Stuff" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D2FF&secondaryColor=FF5B99&center=true&vCenter=true&width=620&height=46&lines=Flutter+%26+Hobby+Builder;Creator+of+Harmonica;Drawing+%26+Trying+New+Stuff" alt="Typing SVG" />
 </p>
 
 ---
 
-### 🎶 Harmonica — My Music Player
+### 🎶 Harmonica 
 
 I built **[Harmonica](https://github.com/garvit-0ps/Harmonica)** because I wanted a lightweight, ad-free desktop music player for Windows
 
