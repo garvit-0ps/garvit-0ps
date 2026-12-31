@@ -1,22 +1,23 @@
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Garvit's World - River, Plants, Animals & Creating" />
+  <img src="./assets/banner.jpg" width="100%" alt="Garvit's Banner" />
 </p>
 
 # 🌿 Hey, I'm Garvit!
 
-> **"I build software by night, sketch whenever inspiration hits, hang out with animals, and love exploring the outdoors. Always down to try something completely new."**
+> I build apps for fun, draw when I feel like it, and love trying new things. Huge fan of cats, dogs, and good music.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D2FF&secondaryColor=FF5B99&center=true&vCenter=true&width=620&height=46&lines=Flutter+Dev+%26+Creative+Builder+🛠️;Cat+%26+Dog+Enthusiast+🐱🐶;Sketching%2C+Art+%26+Nature+Lover+🎨🌿;Creator+of+Harmonica+🎶;Always+Trying+New+Stuff+✨" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D2FF&secondaryColor=FF5B99&center=true&vCenter=true&width=620&height=46&lines=Flutter+Dev+%26+Hobby+Builder;Creator+of+Harmonica;Cats+%26+Dogs+Lover;Drawing+%26+Trying+New+Stuff" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🎶 Harmonica — My Music Player
 
-I built **[Harmonica](https://github.com/garvit-0ps/Harmonica)** because I wanted a lightweight, ad-free desktop music player for Windows. 
+I built **[Harmonica](https://github.com/garvit-0ps/Harmonica)** because I wanted a lightweight, ad-free desktop music player for Windows.
+
 - 🚀 **Features:** Gapless streaming, synced live lyrics, offline downloads, floating mini player, and glass UI.
-- 🛠️ **Built with:** Flutter, Dart, Riverpod, and just_audio.
+- 🛠️ **Built with:** Flutter, Dart, Riverpod, and `just_audio`.
 - 📱 **Future:** Windows alpha is live, with an Android version on the horizon!
 
 <p>
@@ -35,22 +36,13 @@ I built **[Harmonica](https://github.com/garvit-0ps/Harmonica)** because I wante
 
 ---
 
-### 🎨 Things I Love & Do
+### ✨ About Me
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🐱🐶 Animals & Nature</h3>
-      <p>I have a huge soft spot for <b>cats and dogs</b> (basically any animal). Outside of coding, you'll usually find me walking near rivers, hanging out around trees and plants, or playing with pets.</p>
-      <p><b>Vibe:</b> 🌿 Riverside trails · Fluffy cats · Happy dogs · Fresh air</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✏️ Drawing & Trying New Stuff</h3>
-      <p>I love <b>sketching and drawing</b> with whatever is around—pencils, watercolors, digital. I'm always eager to pick up completely unfamiliar hobbies just to see how they work.</p>
-      <p><b>Current experiments:</b> 🎨 Charcoal & pencil sketching · 🤖 Building with AI agents · 🌊 Nature photography</p>
-    </td>
-  </tr>
-</table>
+- 🐱🐶 Big animal person — cats and dogs always make my day better.
+- ✏️ I like drawing and sketching in my free time.
+- 🌿 Love being around nature, plants, and quiet places.
+- 🧪 Always down to try new tools, hobbies, or random project ideas just to see how they turn out.
+- 💻 Currently focused on improving **Harmonica** and experimenting with AI agents.
 
 ---
 
@@ -69,10 +61,10 @@ I built **[Harmonica](https://github.com/garvit-0ps/Harmonica)** because I wante
 
 ### 🌱 Let's Connect!
 
-- 💻 **Check out Harmonica:** [Garvit-0ps / Harmonica](https://github.com/garvit-0ps/Harmonica)
+- 💻 **Check out Harmonica:** [garvit-0ps/Harmonica](https://github.com/garvit-0ps/Harmonica)
 - 📸 **Find me on Instagram:** [@_garvv.it_](https://instagram.com/_garvv.it_)
 - 🐛 **Found a bug?** Open an [Issue](https://github.com/garvit-0ps/Harmonica/issues) on the repo!
 
 <p align="center">
-  <i>"If you read this far, thank you so much for stopping by. Give Harmonica a try and let me know what you think!"</i> 🐾
+  <i>"If you read this far, thank you for stopping by. Give Harmonica a try and let me know what you think!"</i> 🐾
 </p>
