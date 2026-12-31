@@ -4,7 +4,7 @@
 
 # 🌿 Hey, I'm Garvit!
 
-> I build apps for fun, draw when I feel like it, and love trying new things. Huge fan of cats, dogs, and good music.
+> I build apps for fun, draw when I feel like it, and love trying new things. Huge fan of cats and good music
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D2FF&secondaryColor=FF5B99&center=true&vCenter=true&width=620&height=46&lines=Flutter+Dev+%26+Hobby+Builder;Creator+of+Harmonica;Cats+%26+Dogs+Lover;Drawing+%26+Trying+New+Stuff" alt="Typing SVG" />
@@ -14,11 +14,11 @@
 
 ### 🎶 Harmonica — My Music Player
 
-I built **[Harmonica](https://github.com/garvit-0ps/Harmonica)** because I wanted a lightweight, ad-free desktop music player for Windows.
+I built **[Harmonica](https://github.com/garvit-0ps/Harmonica)** because I wanted a lightweight, ad-free desktop music player for Windows
 
-- 🚀 **Features:** Gapless streaming, synced live lyrics, offline downloads, floating mini player, and glass UI.
-- 🛠️ **Built with:** Flutter, Dart, Riverpod, and `just_audio`.
-- 📱 **Future:** Windows alpha is live, with an Android version on the horizon!
+- 🚀 **Features:** Gapless streaming, synced live lyrics, offline downloads, floating mini player, and glass UI
+- 🛠️ **Built with:** Flutter, Dart, Riverpod, and `just_audio`
+- 📱 **Future:** Windows alpha is live, with an Android version on the horizon
 
 <p>
   <a href="https://github.com/garvit-0ps/Harmonica/releases/latest/download/Harmonica-Alpha-windows-x64.zip">
@@ -67,5 +67,5 @@ I built **[Harmonica](https://github.com/garvit-0ps/Harmonica)** because I wante
 - 🐛 **Found a bug?** Open an [Issue](https://github.com/garvit-0ps/Harmonica/issues) on the repo!
 
 <p align="center">
-  <i>"If you read this far, thank you for stopping by. Give Harmonica a try and let me know what you think!"</i> 🐾
+  <i>"If you read this far, thank you for stopping by, Give Harmonica a try and let me know what you think!"</i> 🐾
 </p>
